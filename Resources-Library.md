@@ -1659,7 +1659,7 @@ Examples:
 
 New in [1.50.1b0](https://github.com/gorhill/uBlock/commit/27a54c084556f657522b06484d2e28b21e1fac5a).
 
-Sets a cookie with the specified name, value, and path. Double quotes surrouding the cookie value are allowed.
+Sets a cookie with the specified name, value, and path. Double quotes surrounding the cookie value are allowed.
 
 Parameters:
  - required, cookie name to be set
