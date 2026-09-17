@@ -682,7 +682,7 @@ Examples:
   - `player.theplatform.com##+js(m3u-prune, tvessaiprod.nbcuni.com, /theplatform\.com\/.*?\.m3u8/)`
   - `mephimtv.cc##+js(m3u-prune, /#EXT-X-DISCONTINUITY(.|\n){1\,100}#EXT-X-DISCONTINUITY/gm, mixed.m3u8)`
 
-If the first argument is a regex with multine flag set, the scriptlet will execute the regex against the whole text, and remove matching text from the whole text (New in [1.47.5b10](https://github.com/gorhill/uBlock/commit/b3821e6869d45b5697c44922ee7242e35e11a29d)).
+If the first argument is a regex with multiline flag set, the scriptlet will execute the regex against the whole text and remove matching text from the whole text (New in [1.47.5b10](https://github.com/gorhill/uBlock/commit/b3821e6869d45b5697c44922ee7242e35e11a29d)).
 
 If the matching text does not contain whole lines, the text won't be removed, i.e. it is not allowed to remove only part of a line.
 
@@ -1209,7 +1209,7 @@ Parameters:
  - required, class name or list of class names joined by `|`
  - optional, _CSS selector_, specifies nodes from which classes should be removed
  - optional, new in [1.36](https://github.com/gorhill/uBlock/commit/2de24a11843df653173e50b9e952052361c64147), one or more space-separated tokens dictating the behavior of the scriptlet
-    - `stay`: This tells the scriplet to stay and act on DOM changes, while the default behavior is to act only once when the document becomes interactive.
+    - `stay`: This tells the scriptlet to stay and act on DOM changes, while the default behavior is to act only once when the document becomes interactive.
     - `complete`: This tells the scriplet to start acting only when the document is complete, i.e. once all secondary resources have been loaded, while the default is to start acting when the document is interactive - which is earlier than when the document is complete.
 
 Examples:
@@ -1752,7 +1752,7 @@ Parameters:
     - `none`: to set no path at all
 
 Variadic parameters (must appears after required and optional parameters):
- - `reload, 1`: the scriplet will force a reload of the webpage if the cookie being set was not already set.
+ - `reload, 1`: the scriptlet will force a reload of the webpage if the cookie being set was not already set.
  - `domain, [value]`: the scriptlet will set the domain of the cookie to _value_. Regex is supported ([1.64.1b5](https://github.com/gorhill/uBlock/commit/3a2bb625190488b18c1486e51a1dc8fa465c14b4)), if used it will be matched against `document.location.hostname`.
  - `dontOverwrite, 1`: the scriptlet will not modify the cookie if it already exists.
 
@@ -1788,7 +1788,7 @@ Also see:
 
 New in [1.50.1b4](https://github.com/gorhill/uBlock/commit/9443ba80a06c8748fc5164bb0ad6da752a8b3bf3) and [1.50.1b12](https://github.com/gorhill/uBlock/commit/083a318090e38fb81c2b94ea326521d5a76f7c57).
 
-Set a local/session storage entry to a specific, allowed value. Scriptlet won't set item if storage is full. Double quotes surrouding the key value are allowed.
+Set a local/session storage entry to a specific, allowed value. Scriptlet won't set item if storage is full. Double quotes surrounding the key value are allowed.
 
 - required, key name to be set.
 - required, key value; possible values:
