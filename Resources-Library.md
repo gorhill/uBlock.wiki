@@ -27,7 +27,9 @@
 - [trusted-override-element-method](#trusted-override-element-methodjs-) [Trusted]
 - [trusted-prevent-dom-bypass](#trusted-prevent-dom-bypassjs-) [Trusted]
 - [set-cookie](#set-cookiejs-)
+- [set-cookie-reload](#set-cookie-reloadjs-)
 - [trusted-set-cookie](#trusted-set-cookiejs-) [Trusted]
+- [trusted-set-cookie-reload](#trusted-set-cookie-reloadjs-) [Trusted]
 - [remove-cookie](#remove-cookiejs-) _(cookie-remover)_
 - [set-local-storage-item](#set-local-storage-itemjs-) / set-session-storage-item
 - [trusted-set-local-storage-item](#trusted-set-local-storage-itemjs-) / trusted-set-session-storage-item [Trusted]
@@ -1655,7 +1657,7 @@ Examples:
 
 ***
 
-### set-cookie.js [↪](https://github.com/gorhill/uBlock/blob/4649ae4d78fa7d46e80d71d39d377d1b65309020/assets/resources/scriptlets.js#L2908)
+### set-cookie.js [↪](https://github.com/gorhill/uBlock/blob/4bf3faa12d893eeab5aae13b2b4e1f32af49a7ff/src/js/resources/cookie.js#L242)
 
 New in [1.50.1b0](https://github.com/gorhill/uBlock/commit/27a54c084556f657522b06484d2e28b21e1fac5a).
 
@@ -1727,6 +1729,16 @@ Also see:
 
 ***
 
+### set-cookie-reload.js [↪](https://github.com/gorhill/uBlock/blob/4bf3faa12d893eeab5aae13b2b4e1f32af49a7ff/src/js/resources/cookie.js#L176)
+
+New in [1.52.3b16](https://github.com/gorhill/uBlock/commit/9d3acd91b8b60a8de4af55e6131af79ca03cb8d5).
+
+Sets a cookie with the specified name, value. Forces a reload of the page if the cookie being set was not already set. Double quotes surrounding the cookie value are allowed.
+
+Equivalent to [set-cookie](#set-cookiejs-) with `reload, 1` token.
+
+***
+
 ### trusted-set-cookie.js [↪](https://github.com/gorhill/uBlock/blob/4649ae4d78fa7d46e80d71d39d377d1b65309020/assets/resources/scriptlets.js#L3191)
 
 #### _Trusted scriptlet_
@@ -1781,6 +1793,16 @@ Also see:
 - [AdGuard `trusted-set-cookie-reload`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-set-cookie-reload)
 
 ***
+
+### trusted-set-cookie-reload.js [↪](https://github.com/gorhill/uBlock/blob/4bf3faa12d893eeab5aae13b2b4e1f32af49a7ff/src/js/resources/cookie.js#L337)
+
+New in [1.52.3b16](https://github.com/gorhill/uBlock/commit/9d3acd91b8b60a8de4af55e6131af79ca03cb8d5).
+
+Sets a cookie with arbitrary name and value, and with optional ability to offset cookie attribute 'expires' and set path. Forces a reload of the page if the cookie being set was not already set.
+
+Equivalent to [`trusted-set-cookie`](#trusted-set-cookiejs-) with `reload, 1` token.
+
+```
 
 ### set-local-storage-item.js [↪](https://github.com/gorhill/uBlock/blob/4649ae4d78fa7d46e80d71d39d377d1b65309020/assets/resources/scriptlets.js#L2959)
 
