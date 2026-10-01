@@ -27,7 +27,7 @@ Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d44
 
 ## Not supported
 
-#### `document` for [_entire page exception_](https://help.eyeo.com/en/adblockplus/how-to-write-filters#allowlist)
+#### `document` for [_entire page exception_](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Exception-rules)
 
 It is not supported. The `document` option used with an exception filter is to disable uBO. The `document` option in static exception filters is for the sake of "acceptable ads" support, which uBO does not support.
 
@@ -352,7 +352,7 @@ Will process in a certain way:
 
 #### `css`
 
-Equivalent to `stylesheet` [option](https://help.eyeo.com/en/adblockplus/how-to-write-filters#options). For convenience.
+Equivalent to `stylesheet` [option](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Specifying-filter-options). For convenience.
 
 ***
 
@@ -463,13 +463,13 @@ When used in an exception filter, this will turn off all cosmetic filtering on m
 
 #### `first-party`
 
-Equivalent to `~third-party` [option](https://help.eyeo.com/en/adblockplus/how-to-write-filters#options). Provided strictly for convenience (0.9.9.0).
+Equivalent to `~third-party` [option](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Specifying-filter-options). Provided strictly for convenience (0.9.9.0).
 
 ***
 
 #### `frame`
 
-Equivalent to `subdocument` [option](https://help.eyeo.com/en/adblockplus/how-to-write-filters#options). For convenience.
+Equivalent to `subdocument` [option](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Specifying-filter-options). For convenience.
 
 ***
 
@@ -839,7 +839,7 @@ Example, disable generic cosmetic filtering in all embedded contexts (direct and
 
 #### `xhr`
 
-Equivalent to `xmlhttprequest` [option](https://help.eyeo.com/en/adblockplus/how-to-write-filters#options). For convenience.
+Equivalent to `xmlhttprequest` [option](https://help.adblockplus.org/adblock-plus-help-center/how-to-write-filters#Specifying-filter-options). For convenience.
 
 ***
 
