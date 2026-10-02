@@ -1171,7 +1171,7 @@ Also see:
 ### ~remove-attr.js [↪](https://github.com/gorhill/uBlock/blob/0f330c7359567587df6c35e9108b75c339533a56/assets/resources/scriptlets.js#L658)~
 ### ~ra.js~
 
-Removed. Deprecated by [`:remove-attr()`](./Static-filter-syntax#subjectremove-attrarg-subjectremove-classarg)
+Deprecated by [`:remove-attr()`](./Static-filter-syntax#subjectremove-attrarg-subjectremove-classarg)
 
 **Filter authors must use the new operator instead of the `+js()` counterpart.**
 
@@ -1199,7 +1199,7 @@ Also see:
 ### ~remove-class.js~ [↪](https://github.com/gorhill/uBlock/blob/3160bc8ccdab2b7dbc906ea213b29a4c04120be1/assets/resources/scriptlets.js#L757)
 ### ~rc.js~
 
-Removed. Deprecated by [`:remove-class()`](./Static-filter-syntax#subjectremove-attrarg-subjectremove-classarg)
+Deprecated by [`:remove-class()`](./Static-filter-syntax#subjectremove-attrarg-subjectremove-classarg)
 
 **Filter authors must use the new operator instead of the `+js()` counterpart.**
 
