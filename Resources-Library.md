@@ -61,7 +61,6 @@
 - [disable-newtab-links](#disable-newtab-linksjs-)
 - [close-window](#close-windowjs-) _(window-close-if)_
 - [prevent-window-open](#prevent-window-openjs-) _(nowoif / no-window-open-if / window.open-defuser)_
-- [object-prune](#object-prunejs----fn)
 - [trusted-prune-inbound-object](#trusted-prune-inbound-objectjs-) [Trusted]
 - [trusted-prune-outbound-object](#trusted-prune-outbound-objectjs-) [Trusted]
 - [json-prune](#json-prunejs-)
@@ -447,14 +446,6 @@ Examples:
 
 Also see:
 - [AdGuard `evaldata-prune`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#evaldata-prune)
-
-***
-
-### object-prune.js [↪](https://github.com/gorhill/uBlock/blob/66e3a1ad47162a89709e99072e5eaecdd83cb633/assets/resources/scriptlets.js#L786)  * (fn)
-
-New in [1.51.1b14](https://github.com/gorhill/uBlock/commit/cfac880cf51d8c652ce34ba7fee5e1a45c12ca1c) * (fn)
-
-[Documentation to be completed]
 
 ***
 
