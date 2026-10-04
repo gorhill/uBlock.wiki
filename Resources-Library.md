@@ -1793,8 +1793,6 @@ Sets a cookie with arbitrary name and value, and with optional ability to offset
 
 Equivalent to [`trusted-set-cookie`](#trusted-set-cookiejs-) with `reload, 1` token.
 
-```
-
 ### set-local-storage-item.js [↪](https://github.com/gorhill/uBlock/blob/4649ae4d78fa7d46e80d71d39d377d1b65309020/assets/resources/scriptlets.js#L2959)
 
 ### set-session-storage-item.js [↪](https://github.com/gorhill/uBlock/blob/4649ae4d78fa7d46e80d71d39d377d1b65309020/assets/resources/scriptlets.js#L2959)
