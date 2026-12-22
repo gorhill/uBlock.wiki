@@ -42,7 +42,7 @@ Scriptlet filters are injected as declarative content scripts through Firefox-sp
 
 ### Native PSL API
 
-Firefox exposes [`publicSuffix` API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/publicSuffix) to MV2 extensions such that uBO can use this native API instead of its own JS-based version. The native API also mean that uBO no longer needs to fetch the PSL list from remote server as the API guarantees always up to date results.
+Firefox exposes [`publicSuffix` API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/publicSuffix) to MV2 extensions such that uBO can use this native API instead of its own [JS-based version](https://github.com/gorhill/publicsuffixlist.js). The native API also mean that uBO no longer needs to fetch the PSL list from remote server as the API guarantees always up to date results.
 
 ### Storage compression
 
